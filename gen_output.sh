@@ -2,9 +2,9 @@
 
 # Define the output file names
 COURSE=478
-TYEAR=FA25
-CLASS=02
-SECTION=7410
+TYEAR=SP26
+CLASS=04
+SECTION=12548
 NAME=Giacalone_Anthony
 
 # Generate output files

@@ -1,20 +1,20 @@
 # Introduction to Computer Security
 
-## CECS 478: Section 2 (7410)
+## CECS 478: Section 4 (12548)
 
-### Fall 2025
+### Spring 2026
 
 | Class Lecture | Time                | Room    |
 |---------------|---------------------|---------|
-| Tue Thu       | 12:30 PM - 01:45 PM | HC-120  |
+| Tue Thu       | 9:30 AM - 10:45 AM  | ECS-405 |
 
 | Instructor        | Email                       | Office  | Office Hours                 |
 |-------------------|-----------------------------|---------|------------------------------|
-| Anthony Giacalone | anthony.giacalone@csulb.edu | ECS-501 | 03:00 - 05:00 PM Tu, Th      |
+| Anthony Giacalone | anthony.giacalone@csulb.edu | ECS-501 |  1:30 - 3:30 PM Tu, Th       |
 
 ### Required Textbook
 
-* [Hacking: The Art of Exploitation](https://www.amazon.com/Hacking-Art-Exploitation-Jon-Erickson/dp/1593271441) by Jon Erikson. 2008. 2nd edition.
+No textbook is required for this course. All reading materials will be provided by the instructor.
 
 ### Catalog Description
 
@@ -47,21 +47,21 @@ By the conclusion of this course, students will be able to:
 
 | Week       | Subject                                              |
 |------------|------------------------------------------------------|
-| Aug 25     | Introduction to Computer Security and Hacking        |
-| Sep  1     | Tools, Setup, Environments, VMs/Containers           |
-| Sep  8     | Cryptography                                         |
-| Sep 15     | Cryptography, ctd.                                   |
-| Sep 22     | Cryptography, ctd.                                   |
-| Sep 29     | First exam, Malware                                  |
-| Oct  6     | Malware, ctd.                                        |
-| Oct 13     | Malware, ctd.                                        |
-| Oct 20     | Denial of Service & Networking                       |
-| Oct 27     | DoS, ctd.                                            |
-| Nov  3     | Second Exam, Arbitrary Code Execution                |
-| Nov 10     | ACE, ctd.                                            |
-| Nov 17     | OS Security                                          |
-| Nov 24     | **Fall Break**                                       |
-| Dec 1-8    | Case Studies, Final Exam                             |
+| Jan 19     | Introduction to Computer Security and Hacking        |
+| Jan 26     | Tools, Setup, Environments, VMs/Containers           |
+| Feb  2     | Cryptography                                         |
+| Feb  9     | Cryptography, ctd.                                   |
+| Feb 16     | Cryptography, ctd.                                   |
+| Feb 23     | First exam, Malware                                  |
+| Mar  2     | Malware, ctd.                                        |
+| Mar  9     | Malware, ctd.                                        |
+| Mar 16     | Denial of Service & Networking                       |
+| Mar 30     | **Spring Break**                                     |
+| Apr  6     | Second Exam, Arbitrary Code Execution                |
+| Apr 13     | ACE, ctd.                                            |
+| Apr 20     | OS Security                                          |
+| Apr 27     | Fall Break                                           |
+| May 4-11   | Case Studies, Final Exam                             |
 
 ### Exams
 
