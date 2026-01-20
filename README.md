@@ -59,8 +59,8 @@ By the conclusion of this course, students will be able to:
 | Mar 30     | **Spring Break**                                     |
 | Apr  6     | Second Exam, Arbitrary Code Execution                |
 | Apr 13     | ACE, ctd.                                            |
-| Apr 20     | OS Security                                          |
-| Apr 27     | Fall Break                                           |
+| Apr 20     | User Auth + Access Control                           |
+| Apr 27     | OS Security                                          |
 | May 4-11   | Case Studies, Final Exam                             |
 
 ### Exams
